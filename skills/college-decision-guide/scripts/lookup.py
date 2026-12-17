@@ -12,7 +12,7 @@ INDEX = Path(__file__).resolve().parents[1] / "references" / "index.json"
 
 
 def normalize(text):
-    return "".join(unicodedata.normalize("NFKC", text).casefold().split())
+    return "".join(unicodedata.normalize("NFKC", text).casefold().replace("·", "").split())
 
 
 def search(entries, terms, limit):
@@ -21,7 +21,7 @@ def search(entries, terms, limit):
         title = normalize(entry["title"])
         aliases = [normalize(term) for term in entry["keywords"]]
         context = normalize(" ".join(entry[key] for key in (
-            "section", "paths_raw", "plain_words", "judgment", "action"
+            "display", "section", "paths_raw", "plain_words", "judgment", "action"
         )))
         score = 0
         for term in terms:
@@ -35,28 +35,41 @@ def search(entries, terms, limit):
                 break
         else:
             matches.append((score, entry))
-    matches.sort(key=lambda match: (-match[0], int(match[1]["id"])))
-    return [{key: entry[key] for key in ("id", "title", "file", "plain_words")}
+    matches.sort(key=lambda match: (-match[0], match[1]["number"]))
+    return [{key: entry[key] for key in ("id", "display", "number", "title", "file", "plain_words")}
             for _, entry in matches[:limit]]
 
 
 def main():
     parser = argparse.ArgumentParser(description="Find relevant college guide entries.")
-    parser.add_argument("terms", nargs="+", help='Short keywords or entry numbers like "#115".')
+    parser.add_argument("terms", nargs="+", help='Short keywords or entry numbers like "自媒体 · 第1问" and "#104".')
     parser.add_argument("--limit", type=int, default=6, help="Maximum keyword matches (default: 6).")
     args = parser.parse_args()
     terms = [normalize(term) for term in args.terms]
     if not all(terms) or args.limit < 1:
         parser.error("keywords must not be empty and --limit must be positive")
     index = json.loads(INDEX.read_text(encoding="utf-8"))
-    if all(re.fullmatch(r"#\d+", term) for term in terms):
-        entries = {int(entry["id"]): entry for entry in index["entries"]}
-        ids = list(dict.fromkeys(int(term[1:]) for term in terms))
-        missing = [f"#{ident}" for ident in ids if ident not in entries]
+
+    displays = {normalize(e["display"]) for e in index["entries"]}
+
+    def parse_key(term):
+        if term in displays:
+            return term
+        if re.fullmatch(r"#\d+", term):
+            return "#" + term[1:].zfill(2)
+        if re.fullmatch(r"#?\d{2}\.\d{2}", term):
+            return term.lstrip("#")
+        return None
+
+    keys = [parse_key(term) for term in terms]
+    if all(keys):
+        entries = {key: entry for entry in index["entries"]
+                   for key in (entry["number"], "#" + entry["id"], normalize(entry["display"]))}
+        missing = [key for key in keys if key not in entries]
         if missing:
             parser.error("unknown entry: " + ", ".join(missing))
-        results = [entries[ident] for ident in ids]
-    elif any(re.fullmatch(r"#\d+", term) for term in terms):
+        results = list({entries[key]["id"]: entries[key] for key in keys}.values())
+    elif any(keys):
         parser.error("use either entry numbers or keywords")
     else:
         results = search(index["entries"], terms, args.limit)

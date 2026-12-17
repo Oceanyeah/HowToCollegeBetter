@@ -1,6 +1,6 @@
-# 爱情篇｜喜欢一个人以后
+# 09 爱情篇｜喜欢一个人以后
 
-有的人入学第三天就遇到了喜欢的人，有的人直到毕业也没想过要谈。这里没有进度表。你可以从“怎么认识人”读起，也可以直接翻到“我该怎么拒绝”。
+有的人入学第三天就遇到了喜欢的人，有的人直到毕业也没想过要谈。这里没有进度表。你可以从怎么认识人读起，也可以直接翻到怎么拒绝。
 
 ### 词条 #121：教室、食堂、宿舍，天天就这几个人，去哪儿认识新朋友？
 
@@ -13,6 +13,8 @@
 还可以跟朋友说“你们下次拼桌游缺人的话叫我”。参加了几次，跟谁都没来电，但多了两三个能约饭的人，这趟也挺值。要是你只是想有人一起吃饭，可以先看 #81。
 
 * **依据与出处** 【A 级】Jeffrey A. Hall 的[《How many hours does it take to make a friend?》](https://journals.sagepub.com/doi/full/10.1177/0265407518761225)（2018 年在线发表）研究新近搬家的人和大学新生，考察一起度过的时间、休闲活动与友谊亲近程度的关系。研究对象是友谊，不能据此算出恋爱概率。【C 级】活动和开口方式为本指南举例。
+
+---
 
 ### 词条 #122：加了微信，第一句除了“在吗”还能发什么？
 
@@ -28,6 +30,8 @@
 
 * **依据与出处** 【A 级】Huang 等（2017）[提问与好感研究](https://pubmed.ncbi.nlm.nih.gov/28447835/)及[2025 年更正](https://pubmed.ncbi.nlm.nih.gov/40111841/)讨论交谈中的追问和对方感受到的回应，不能凭一两句回复推断心意。【B 级】英国赫特福德郡警方[首次见面的地点与安全建议](https://www.herts.police.uk/police-forces/hertfordshire-constabulary/areas/campaigns/online-dating/opt-for-a-neutral-meeting-place/)涉及白天、公共场所和告知朋友。【C 级】聊天例子由本指南拟写。
 
+---
+
 ### 词条 #123：喜欢上一个朋友，怎么开口约一次会？
 
 你们已经一起吃过十几顿饭了。你鼓足勇气问“明天还去二食堂吗”，对方可能只在想，明天二食堂有没有糖醋里脊。
@@ -40,7 +44,9 @@
 
 当朋友谈得来，约会时却未必自在。散场后想再见就说“跟你逛展挺开心的，下次要不要去逛旧书店？”发现还是当朋友舒服，也可以过两天说清楚。另一个人可能需要一点时间才能再跟你一起吃饭。
 
-* **依据与出处** 【B 级】深圳大学[《大学生心理健康知识手册》恋爱篇第 12、13 问](https://xinli.szu.edu.cn/__local/9/23/3C/9B3C53B49FB4E8372F233B993C9_871D2736_26446D.pdf?e=.pdf#page=94)谈表达好感、尊重对方选择。[西南财经大学心理健康中心《恋爱中的暧昧和纠结》](https://xinli.swufe.edu.cn/info/1671/12241.htm)谈到以朋友方式相处或直接表达。【C 级】邀约对话为举例。
+* **依据与出处** 【B 级】love is respect [《了解自己的边界》](https://www.loveisrespect.org/resources/what-are-my-boundaries/)。【C 级】邀约对话为举例。
+
+---
 
 ### 词条 #124：“最近有点忙，下次吧”，还要接着追吗？
 
@@ -52,7 +58,9 @@
 
 难受也不用装大方。可以说“知道了，谢谢你跟我直说。我可能得缓几天，这周先不一起自习了”。给自己留点距离，不用立刻演回最好的朋友。
 
-* **依据与出处** 【B 级】莫纳什大学[《Respectful relationships》](https://www.monash.edu/students/support/equity-diversity-inclusion/resources/respectful-relationships)关于尊重拒绝的说明，另见深圳大学[《大学生心理健康知识手册》恋爱篇](https://xinli.szu.edu.cn/__local/9/23/3C/9B3C53B49FB4E8372F233B993C9_871D2736_26446D.pdf?e=.pdf#page=94)。【C 级】把下一次邀约留给对方是本指南的建议，“忙”没有固定含义。
+* **依据与出处** 【B 级】love is respect [《被拒绝以后》](https://www.loveisrespect.org/resources/dealing-with-rejection/)。【C 级】把下一次邀约留给对方是本指南的建议，“忙”没有固定含义。
+
+---
 
 ### 词条 #125：被表白了，答应、拒绝、还没想好，各能怎么说？
 
@@ -66,7 +74,9 @@
 
 **不想交往。** “谢谢你告诉我。我不想跟你谈恋爱。”要是并不想做朋友，也不用许诺“以后还是最好的朋友”。第二天一起上课，正常说作业就行。对方反复追问、堵门或威胁时，去看 #131。
 
-* **依据与出处** 【B 级】莫纳什大学[《How to say no to a relationship》](https://www.monash.edu/students/support/equity-diversity-inclusion/resources/respectful-relationships/accordians/how-to-say-no-to-a-relationship)建议清楚拒绝，不必反复解释或谈判。【C 级】围观、暂缓答复和确认关系的说法为本指南举例。
+* **依据与出处** 【B 级】love is respect [《尊重对方的边界》](https://www.loveisrespect.org/resources/respecting-your-partners-boundaries/)。【C 级】围观、暂缓答复和确认关系的说法为本指南举例。
+
+---
 
 ### 词条 #126：每天都说晚安，见朋友时怎么还介绍我是“同学”？
 
@@ -80,7 +90,9 @@
 
 对方说“我就想维持现在这样”，你却想要一段彼此只和对方约会的关系，可以说“这样下去我会不好受，我想先停一停”。不必等到能给对方安上一个坏名声，才有理由离开。
 
-* **依据与出处** 【B 级】西南财经大学心理健康中心 2024 年[《恋爱中的暧昧和纠结》](https://xinli.swufe.edu.cn/info/1671/12241.htm)讨论互动频繁但未明确关系的困扰。【C 级】关于公开范围、是否还和他人约会的问法是本指南的延伸。
+* **依据与出处** 【B 级】love is respect [《边界与期待》](https://www.loveisrespect.org/resources/boundaries-expectations/)。【C 级】关于公开范围、是否还和他人约会的问法是本指南的延伸。
+
+---
 
 ### 词条 #127：谈恋爱以后，晚饭还能跟室友一起吃吗？
 
@@ -94,7 +106,9 @@
 
 也留意一下对方怎么对你。你说想一个人待一晚，能不能安心看完一部电影？同样，轮到对方想静一静，你能不能放心去做自己的事？如果一见朋友就要被查手机，看看 #131。
 
-* **依据与出处** 【C 级】参考白岛岩心[《健康长久的亲密关系，离不开「边界感」》](https://tpxy.usts.edu.cn/xlzx/info/1030/1906.htm)（苏州科技大学天平学院心理健康服务中心转载）和 love is respect [关于亲密关系中个人空间的建议](https://www.loveisrespect.org/resources/creating-boundaries-in-romantic-relationships/)。砂锅的故事和见面频率仅举例。
+* **依据与出处** 【B 级】love is respect [《在亲密关系里保留自己的空间》](https://www.loveisrespect.org/resources/creating-boundaries-in-romantic-relationships/)。【C 级】砂锅的故事和见面频率仅举例。
+
+---
 
 ### 词条 #128：生活费差一倍，约会每次都平摊，怎么还是吃不消？
 
@@ -108,7 +122,9 @@
 
 要是已经借钱约会了，先把下一次安排换成散步，给吃饭、交通留够钱。借款、代垫和礼物分开说清楚，尤其别替对方办分期。#23 #21 #135
 
-* **依据与出处** 【B 级】Moorpark College 学生健康中心[《Dating. Who pays?》第 2 页](https://www.moorparkcollege.edu/sites/moorparkcollege/files/media/pdf_document/2023/Dating.%20Who%20pays.pdf#page=2)列出不同付费方式的利弊。【C 级】金额、演出安排和说法是示例，双方可以另商量。
+* **依据与出处** 【B 级】关于事先谈好共同开支，可参考 love is respect [讨论财务安排的建议](https://www.loveisrespect.org/resources/moving-in-together-tips-for-being-financially-safe/)，原文场景为同居。【C 级】金额、演出安排和说法是示例，双方可以另商量。
+
+---
 
 ### 词条 #129：明明在吵迟到，怎么吵到“你从来没在乎过我”？
 
@@ -124,7 +140,9 @@
 
 如果你担心说错一个字就会被打、被堵住去路，先离开求助，见 #131。
 
-* **依据与出处** 【B 级】华中科技大学心理健康教育中心李京京[《情绪压抑在亲密关系冲突中的代际传递与修复》](https://xlzx.hust.edu.cn/info/1087/1939.htm)以好友冲突说明如何表达感受和需要。犹他州立大学推广部[《Managing Conflict with Negotiated Time-Outs》](https://extension.usu.edu/relationships/faq/managing-conflict-with-negotiated-time-outs)讨论双方约定暂停和恢复谈话。【C 级】实验课与对话由本指南拟写，适用于双方都能安全说话的情况。
+* **依据与出处** 【B 级】英国 NHS [维系健康关系的建议](https://www.nhs.uk/every-mind-matters/lifes-challenges/maintaining-healthy-relationships-and-mental-wellbeing/)谈到倾听、暂时离开争执和冷静后再谈。【C 级】实验课与对话由本指南拟写，适用于双方都能安全说话的情况。
+
+---
 
 ### 词条 #130：刚才答应了，亲到一半又不想继续，能反悔吗？
 
@@ -136,7 +154,9 @@
 
 避孕和防护最好穿着衣服、两个人都不着急的时候就谈好。任何一方不同意现有安排，这次就不做。已经发生安全套破裂、可能的感染暴露，尽快看 #67 里的就医步骤。遇到强迫或伤害，可直接去安全处求助、就医，见 #63。
 
-* **依据与出处** 【B 级】武汉华夏理工学院外国语学院 2026 年[《“爱情中的性同意”主题讲座》](https://www.whhxit.edu.cn/wgy/info/1055/200463.htm)介绍清醒、自愿、针对具体行为、可随时撤回等原则。【C 级】这里写的是双方如何照顾彼此。医疗建议的依据见 #67，个案法律责任不能凭一段对话判定。
+* **依据与出处** 【B 级】[Planned Parenthood 对性同意的解释](https://www.plannedparenthood.org/learn/relationships/sexual-consent)与 [love is respect 的说明](https://www.loveisrespect.org/resources/how-consent-works/)涉及自愿、具体和随时撤回。【C 级】这里写的是双方如何照顾彼此。医疗建议的依据见 #67，个案法律责任不能凭一段对话判定。
+
+---
 
 ### 词条 #131：“爱我就把定位打开”，拒绝以后对方开始堵宿舍怎么办？
 
@@ -150,6 +170,8 @@
 
 * **依据与出处** 【A 级】[《中华人民共和国治安管理处罚法》](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2025/art_8a1c722747214869b28c0ad7a0f8bb7a.html)（2025 年修订，2026 年施行）第五十条第一款第五项及第二款，符合相关情形的禁止接触措施须经公安机关负责人批准。【B 级】澳大利亚网络安全专员办公室[亲密关系中的技术控制及安全规划](https://www.esafety.gov.au/women/reduce-technology-facilitated-abuse)和[安全设备与定位检查建议](https://www.esafety.gov.au/sites/default/files/2025-03/Guide-to-support-clients-thinking-about-leaving-their-abuser_WEB_0.pdf?v=1765843200031#page=2)。【C 级】校内求助场景为本指南举例，境外服务渠道不适用于中国大陆。
 
+---
+
 ### 词条 #132：一个考上外地的研，一个拿到本地的工作，谁跟谁走？
 
 在放弃入学或拒绝工作以前，各自想一个有点扫兴的问题。假如到了那座城市，白天一整天都见不到对方，我还愿意在那里过日子吗？
@@ -160,7 +182,9 @@
 
 约个具体日子再谈这件事，例如第一次见面回来后的周末。到那天，谁累、谁总在请假、下次能不能换个人跑，都摊开说。发现两个人都舍不得自己的机会，可以承认舍不得。至于还愿不愿意继续，要听两个人各自的答案。
 
-* **依据与出处** 【B 级】济宁学院学生工作处 2025 年[《毕业了，我们的恋情该何去何从？》](https://xgc.jnxy.edu.cn/info/1027/3475.htm)讨论异地的沟通、见面和毕业去向。【C 级】车费、时间与比较方法为示例。比较城市日常收支还可用 #96 的工具。
+* **依据与出处** 【B 级】英国 NHS [维系健康关系的建议](https://www.nhs.uk/every-mind-matters/lifes-challenges/maintaining-healthy-relationships-and-mental-wellbeing/)谈到主动沟通和定期了解彼此的想法。【C 级】车费、时间与比较方法为示例。比较城市日常收支还可用 #96 的工具。
+
+---
 
 ### 词条 #133：分手了，下周还得坐在一起做小组作业
 
@@ -174,4 +198,4 @@
 
 如果已经连续一段时间吃不下、睡不好、上不了课，可以约学校心理咨询中心，见 #27。要是对方已经明确要求停止联系，就别借着还东西、核对作业反复找人。
 
-* **依据与出处** 【B 级】长沙理工大学心理健康教育中心 2026 年[《给毕业生的心理指南·自我与意义篇》](https://www.csust.edu.cn/xljkjyzx/info/1131/2996.htm)讨论毕业分手后的情绪和日常生活。【C 级】love is respect [《Should we break up?》](https://www.loveisrespect.org/resources/should-we-break-up/)给出不安全关系中的分手建议。小组作业、归还物品和夜间安排为本指南举例。
+* **依据与出处** 【B 级】love is respect [《要分手吗》](https://www.loveisrespect.org/resources/should-we-break-up/)。【C 级】小组作业、归还物品和夜间安排为本指南举例。
